@@ -39,3 +39,16 @@ pool.verify_ledger()   # 验台账：篡改现形，合法增长不算篡改
 | 验封 | 篡改现形 | `verify_ledger` | 前缀核验，合法增长不算篡改 |
 
 边界：算子 v0.1，三官齐备；遵循元法第四条「只增不覆盖」，方法只增不改名不删，行为变更走新版本。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
